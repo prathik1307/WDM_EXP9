@@ -34,3 +34,5 @@ for this purpose.
 <img width="1441" height="925" alt="image" src="https://github.com/user-attachments/assets/6ab87280-a888-4fe4-879e-c5c049e69804" />
 
 ### Result:
+
+Thus, the preprocessing technique on twitter data in Rapidminer has been implemented.
